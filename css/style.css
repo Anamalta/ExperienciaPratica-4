@@ -1,16 +1,16 @@
 /* Reset e base */
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:Inter, Poppins, Arial, sans-serif;background:linear-gradient(135deg,#eef7f5,#ffffff);color:#122;line-height:1.5;min-height:100vh}
+body{font-family:Inter,Poppins,Arial,sans-serif;background:linear-gradient(135deg,#eef7f5,#ffffff);color:#122;line-height:1.5;min-height:100vh}
 .container{max-width:1100px;margin:0 auto;padding:18px}
 
 /* Header */
 .site-header{background:linear-gradient(90deg,#0d8b7a,#12b09a);color:#fff}
-.header-inner{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px;border-radius:12px;margin:12px}
-.brand{display:flex;align-items:center;gap:12px}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px;border-radius:12px;margin:12px;flex-wrap:wrap}
+.brand{display:flex;flex-direction:column;gap:6px}
 .logo img{width:56px;height:56px;border-radius:10px;object-fit:cover}
 h1{font-size:20px}
-.tag{font-size:13px;opacity:.95}
+.tag,.small{font-size:13px;opacity:.95}
 .nav-list{display:flex;gap:12px;list-style:none}
 .nav-link{color:#fff;text-decoration:none;padding:8px 12px;border-radius:10px;font-weight:700}
 .nav-link.ativo{background:rgba(255,255,255,0.12)}
@@ -36,9 +36,9 @@ form{max-width:880px;margin:0 auto;background:#fff;padding:18px;border-radius:12
 label{font-weight:600;color:#0d7a6c;margin-bottom:6px;font-size:13px}
 input,select,textarea{padding:10px 12px;border-radius:10px;border:1px solid #d6eaea;background:#fbfffe;font-size:14px}
 input:focus,select:focus,textarea:focus{outline:none;border-color:#12b09a;box-shadow:0 6px 18px rgba(18,176,154,0.12)}
-textarea{min-height:110px}
+textarea{min-height:110px;resize:vertical}
+.checkbox-group, .checkbox-row{display:flex;flex-wrap:wrap;gap:12px}
 .actions{display:flex;gap:12px;align-items:center;justify-content:flex-end;margin-top:8px}
-.checkbox-row{display:flex;gap:12px;flex-wrap:wrap}
 .small{font-size:13px;color:#3a4a4a}
 
 /* Inline alerts */
@@ -51,7 +51,7 @@ textarea{min-height:110px}
 .modal-inner{background:#fff;padding:18px;border-radius:12px;max-width:420px;width:100%;text-align:center}
 
 /* Footer */
-.footer-inner{padding:16px;text-align:center;background:transparent;color:#fff}
+.footer-inner{padding:16px;text-align:center;background:#0d8b7a;color:#fff;border-top:4px solid #12b09a}
 
 /* Accessibility helpers */
 .user-is-tabbing :focus{outline:3px solid #fff;outline-offset:3px}
