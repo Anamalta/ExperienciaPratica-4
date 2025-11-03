@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Abraço Amigo — Plataforma da Melhor Idade</title>
+  <meta name="description" content="Abraço Amigo — projetos, voluntariado e apoio para idosos. Cadastre-se para ser voluntário e conheça nossas ações.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <div class="brand">
+        <button id="toggleTheme" class="theme-toggle" aria-pressed="false" aria-label="Alternar tema">Tema</button>
+        <div class="logo" aria-hidden="true">
+          <img src="assets/imagens/aula_de_musica.jpg" alt="Logo Abraço Amigo"/>
+        </div>
+        <div>
+          <h1>Abraço Amigo</h1>
+          <p class="tag">Amor e atenção para a melhor idade</p>
+        </div>
+      </div>
+
+      <nav aria-label="Menu principal">
+        <ul class="nav-list">
+          <li><a href="#home" data-page="home" class="nav-link ativo">Home</a></li>
+          <li><a href="#projetos" data-page="projetos" class="nav-link">Projetos</a></li>
+          <li><a href="#cadastro" data-page="cadastro" class="nav-link">Cadastro</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo" tabindex="-1">
+    <!-- Conteúdo injetado pela SPA (js/main.js) -->
+  </main>
+
+  <!-- Modal (acessível) -->
+  <div id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" class="modal" hidden>
+    <div class="modal-inner">
+      <h2 id="modalTitle">Aviso</h2>
+      <p id="modalMsg">Mensagem</p>
+      <button id="closeModal" class="btn">Fechar</button>
+    </div>
+  </div>
+
+  <footer role="contentinfo">
+    <div class="container footer-inner">
+      <p>© 2025 Abraço Amigo — contato: abracoamigo@gmail.com</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
+
+
