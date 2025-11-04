@@ -5,7 +5,7 @@
 O site **Abraço Amigo** foi desenvolvido como parte da *Experiência Prática 4*, com foco em acessibilidade, versionamento e deploy profissional.  
 A ONG tem como missão promover o bem-estar e a integração social da melhor idade, através de projetos de convivência, oficinas e ações voluntárias.
 
----
+
 
 ## 🎯 Objetivos da Entrega Final
 
@@ -16,7 +16,7 @@ Esta entrega consolida todo o projeto com:
 - ✅ **Otimização para Produção (minificação e compressão)**
 - ✅ **Documentação Técnica Completa (README e versionamento)**
 
----
+
 
 ## ⚙️ Tecnologias Utilizadas
 
@@ -26,7 +26,7 @@ Esta entrega consolida todo o projeto com:
 - **Git & GitHub** (versionamento com GitFlow)
 - **Ferramentas de Otimização** (minificação e compressão de imagens)
 
----
+
 
 ## 🧩 Estrutura do Projeto
 
@@ -50,14 +50,14 @@ ExperienciaPratica-4/
 └── README.md 
 
 
----
+
 
 ## 🚀 Como Rodar Localmente
 
 1. Clone o repositório:
-   ```bash
-   git clone https://github.com/SEU_USUARIO/ExperienciaPratica-3.git
-   cd ExperienciaPratica-3
+
+   git clone https://github.com/Anamalta/ExperienciaPratica-4
+   cd ExperienciaPratica-4
 
 Execute localmente (exemplo com Python 3):
 python -m http.server 8000
@@ -141,5 +141,6 @@ README completo e profissional
 
 👩‍💻 Autora
 Ana Cláudia de Sá
-💬 Projeto desenvolvido para a disciplina Experiência Prática43 – Desenvolvimento Font-End para Web
+💬 Projeto desenvolvido para a disciplina Experiência Prática 4 – Desenvolvimento Font-End para Web
 📧 Contato: abracoamigo@gmail.com
+
